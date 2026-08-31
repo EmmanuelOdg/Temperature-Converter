@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dist.css">
+    <title>Temperature Converter</title>
+</head>
+<body class="flex justify-center bg-[#C3CDD0]">
+    <form class="flex flex-col items-center text-center m-5 p-20 shadow-[5px_5px_15px_#1f1d1c] rounded-md bg-[#E3E9EA]">
+
+        <!--Temperature Converter text-->
+        <p class="text-3xl font-mono font-bold text-[#C1440E]">Temperature Converter;</p><br>
+
+        <!--Input space-->
+        <input type="number" class="text-3xl border-2 rounded-md text-center w-50" value="0" id="input">
+
+        <!--Celsius to fahrenehit button-->
+        <label class="text-xl flex text-center font-semibold mt-3">
+        <input type="radio" name="unit" class="mr-3" id="toFahrenehit">Celsius → Fahrenehit
+        </label>
+
+        <!--fahrenehit to Celsius button-->
+        <label class="text-xl flex items-center font-semibold mt-1">
+        <input type="radio" name="unit" class="mr-3" id="toCelsius">Fahrenehit → Celsius
+        </label>
+
+        <!--Submit button-->
+        <button type="button" class="mt-2 border rounded-md font-bold px-2 bg-[#1D6F78] text-white cursor-pointer hover:bg-[#142229]" id="submit" onclick="convert()">Submit</button>
+
+        <!--Result space-->
+        <p class="mt-2" id="result"></p>
+    </form>
+    
+    <script src="test.js"></script>
+</body>
+</html>
